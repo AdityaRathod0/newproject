@@ -1,0 +1,9 @@
+.card1{
+  width: 400px !important;
+  height: 500px;
+  float: left;
+  margin: 10px;
+  box-shadow: 10px 10px 10px 10px rgb(63, 62, 62);
+  cursor: pointer;
+
+}
